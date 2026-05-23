@@ -1,4 +1,10 @@
 import time
+import paho.mqtt.client as mqtt
+
+# Version 3 used
+version = 3
+# TCP used
+transport = 'tcp'
 
 sub_topics = ['request/go',
               'request/delay',
